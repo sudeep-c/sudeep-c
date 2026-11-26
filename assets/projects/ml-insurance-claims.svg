@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="224" viewBox="0 0 888 224" role="img" aria-label="ML-Insurance-Claims-Severity-Prediction pipeline diagram">
+<style>
+:root{color-scheme:light dark;--bg:#0d1117;--panel:#161b22;--inner:#010409;--fg:#f0f6fc;--muted:#8b949e;--border:#30363d;--green:#3fb950;--blue:#58a6ff;--purple:#bc8cff}
+@media(prefers-color-scheme:light){:root{--bg:#ffffff;--panel:#f6f8fa;--inner:#f6f8fa;--fg:#1f2328;--muted:#57606a;--border:#d0d7de;--green:#1a7f37;--blue:#0969da;--purple:#8250df}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
+.fg{fill:var(--fg)}.muted{fill:var(--muted)}.green{fill:var(--green)}.blue{fill:var(--blue)}.purple{fill:var(--purple)}
+.box{fill:var(--panel);stroke:var(--border)}
+</style>
+<rect width="888" height="224" rx="16" fill="var(--bg)" stroke="var(--border)"/>
+<text class="purple" x="38" y="38" font-size="13" font-weight="700">APPLIED ML · ENSEMBLES</text>
+<text class="fg" x="38" y="70" font-size="21" font-weight="700">End-to-end ensemble modeling for insurance claims severity</text>
+<path d="M214 136 H238" stroke="var(--purple)" stroke-width="2"/><path d="M232 130 l8 6 -8 6" fill="none" stroke="var(--purple)" stroke-width="2"/><path d="M426 136 H450" stroke="var(--purple)" stroke-width="2"/><path d="M444 130 l8 6 -8 6" fill="none" stroke="var(--purple)" stroke-width="2"/><path d="M638 136 H662" stroke="var(--purple)" stroke-width="2"/><path d="M656 130 l8 6 -8 6" fill="none" stroke="var(--purple)" stroke-width="2"/>
+<rect class="box" x="38" y="102" width="176" height="68" rx="12"/><text class="fg" x="126" y="142" text-anchor="middle" font-size="14" font-weight="700">Claims Dataset</text><rect class="box" x="250" y="102" width="176" height="68" rx="12"/><text class="fg" x="338" y="142" text-anchor="middle" font-size="14" font-weight="700">Feature Pipeline</text><rect class="box" x="462" y="102" width="176" height="68" rx="12"/><text class="fg" x="550" y="142" text-anchor="middle" font-size="14" font-weight="700">Ensemble Models</text><rect class="box" x="674" y="102" width="176" height="68" rx="12"/><text class="fg" x="762" y="142" text-anchor="middle" font-size="14" font-weight="700">Loss Evaluation</text>
+<text class="muted" x="38" y="202" font-size="12.5">First proof: run the severity &amp; loss notebooks against test_data_subset.csv.</text>
+</svg>

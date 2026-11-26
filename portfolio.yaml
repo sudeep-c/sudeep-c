@@ -1,0 +1,117 @@
+identity:
+  name: Sudeep Chakraborty
+  handle: sudeep-c
+  terminal_title: ~/sudeep-c — agents.robotics.log
+  role_line: agentic ai · google adk · robotics · applied ml
+  headline: I build agentic AI systems with Google ADK and explore where reasoning models meet robotics.
+  subline: guarded tools. reproducible proofs. real-world actuation.
+  loop: intent → contract → agent → evidence
+  github: https://github.com/sudeep-c
+  linkedin: https://www.linkedin.com/in/sudeep-chakraborty/
+  site: https://sudeep-c.github.io/sudeep-c/
+
+now:
+  - label: BUILDING
+    project: Industry-Agents-Template
+    text: enterprise multi-agent fleets on Google ADK v2.0 with Model Armor & Cloud Trace
+  - label: EXPLORING
+    project: adk-robotics-bridge
+    text: bridging Google ADK & MCP tools into ROS 2 / simulated robot control loops
+  - label: CURATING
+    project: agentic-robotics-field-guide
+    text: opinionated field guide to the best ADK, MCP, Robotics & ML eval ecosystems
+
+pillars:
+  - id: adk
+    title: 1. Agentic AI & Google ADK
+    subtitle: worker-critic · Model Armor · multi-agent orchestration
+    targets:
+      - Industry-Agents-Template
+      - NEXTGENMARKETER
+  - id: robotics
+    title: 2. Robotics & Embodied AI
+    subtitle: ADK ↔ ROS 2 / LeRobot / simulation control loops
+    targets:
+      - adk-robotics-bridge (upcoming)
+  - id: ml
+    title: 3. Applied ML Engineering
+    subtitle: tabular ensembles · reproducible evaluation notebooks
+    targets:
+      - ML-Insurance-Claims-Severity-Prediction
+  - id: curation
+    title: 4. Curated Community Best
+    subtitle: opinionated field guides · teardowns · Star Lists
+    targets:
+      - agentic-robotics-field-guide
+
+projects:
+  - id: industry-agents-template
+    name: Industry-Agents-Template
+    repo: https://github.com/sudeep-c/Industry-Agents-Template
+    category: AGENTIC AI · GOOGLE ADK v2.0
+    accent: green
+    tagline: Enterprise multi-agent fleet blueprint with safety & telemetry
+    audience: You want a production-grade Google ADK v2.0 scaffold with guardrails, BigQuery controls, and showcase portal.
+    mechanism: intent → ADK orchestrator → worker/critic + Model Armor → Cloud Run & portal
+    pipeline:
+      - ADK Orchestrator
+      - Worker · Critic
+      - Model Armor · BQ
+      - Cloud Run · Portal
+    evidence: "First proof: pytest tests/ && python3 scripts/scaffold_agent.py — zero secrets required locally."
+    stack: [Python, Google ADK, Gemini, Model Armor, BigQuery, Cloud Run]
+
+  - id: nextgenmarketer
+    name: NEXTGENMARKETER
+    repo: https://github.com/sudeep-c/NEXTGENMARKETER
+    category: MULTI-AGENT RAG · LOCAL-FIRST
+    accent: blue
+    tagline: Local-first multi-agent campaign strategist (LangGraph + Ollama)
+    audience: You want specialized agents collaborating over private customer data without external cloud calls.
+    mechanism: CSV datasets → ChromaDB RAG → 4 LangGraph agents → campaign JSON + Streamlit UI
+    pipeline:
+      - CSV Datasets
+      - ChromaDB RAG
+      - 4 LangGraph Agents
+      - JSON + Streamlit
+    evidence: "First proof: python ingest.py && streamlit run streamlit_app_chat.py (100% local Ollama)."
+    stack: [Python, LangGraph, Ollama, ChromaDB, Streamlit]
+
+  - id: ml-insurance-claims
+    name: ML-Insurance-Claims-Severity-Prediction
+    repo: https://github.com/sudeep-c/ML-Insurance-Claims-Severity-Prediction
+    category: APPLIED ML · ENSEMBLES
+    accent: purple
+    tagline: End-to-end ensemble modeling for insurance claims severity
+    audience: You want a clean tabular ML baseline comparing feature pipelines and ensemble loss predictors.
+    mechanism: raw claims data → feature engineering → ensemble regressors → severity & loss eval
+    pipeline:
+      - Claims Dataset
+      - Feature Pipeline
+      - Ensemble Models
+      - Loss Evaluation
+    evidence: "First proof: run the severity & loss notebooks against test_data_subset.csv."
+    stack: [Python, Jupyter, Scikit-Learn, Gradient Boosting]
+
+  - id: agentic-robotics-field-guide
+    name: agentic-robotics-field-guide
+    repo: https://github.com/sudeep-c/agentic-robotics-field-guide
+    category: CURATED HUB · ADK + ROBOTICS
+    accent: blue
+    tagline: Opinionated decision matrix for Google ADK, MCP & Robotics
+    audience: You want vetted open-source repos, architecture teardowns, and ADK rebuilds with clear attribution.
+    mechanism: ecosystem scan → practitioner verdict → teardowns & ADK ports → decision matrix
+    pipeline:
+      - Ecosystem Scan
+      - Practitioner Verdict
+      - Teardowns · Ports
+      - Field Guide
+    evidence: "First proof: pick a use case from the ADK or Robotics matrix and jump straight to the vetted repo."
+    stack: [Google ADK, MCP, ROS 2, LeRobot, Evals]
+
+principles:
+  - FIRST PROOF BEFORE ARCHITECTURE TOURS
+  - GUARDED TOOLS BEFORE AUTONOMOUS ACTION
+  - REPRODUCIBLE EVALS OVER VIBES
+  - ATTRIBUTE UPSTREAM; ADD ORIGINAL VALUE
+  - CLEAN REPOS OVER FORK CLUTTER

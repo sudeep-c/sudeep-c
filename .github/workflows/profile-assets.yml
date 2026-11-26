@@ -1,0 +1,35 @@
+name: Refresh profile visuals and site
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "portfolio.yaml"
+      - "scripts/generate_portfolio.py"
+      - ".github/workflows/profile-assets.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PyYAML
+        run: python3 -m pip install --disable-pip-version-check pyyaml
+      - name: Regenerate SVGs and site
+        run: python3 scripts/generate_portfolio.py
+      - name: Commit updated visuals
+        run: |
+          if git diff --quiet -- assets site generated; then
+            echo "No visual changes detected"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets site generated
+          git commit -m "chore(profile): refresh generated SVGs and site"
+          git push

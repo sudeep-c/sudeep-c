@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Sudeep Chakraborty — agentic ai · google adk · robotics · applied ml</title>
+<desc id="desc">Editorial terminal hero for Sudeep Chakraborty's GitHub profile.</desc>
+<style>
+:root{color-scheme:light dark;--bg:#0d1117;--panel:#161b22;--inner:#010409;--fg:#f0f6fc;--muted:#8b949e;--border:#30363d;--green:#3fb950;--blue:#58a6ff;--purple:#bc8cff}
+@media(prefers-color-scheme:light){:root{--bg:#ffffff;--panel:#f6f8fa;--inner:#f6f8fa;--fg:#1f2328;--muted:#57606a;--border:#d0d7de;--green:#1a7f37;--blue:#0969da;--purple:#8250df}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
+.fg{fill:var(--fg)}.muted{fill:var(--muted)}.green{fill:var(--green)}.blue{fill:var(--blue)}.purple{fill:var(--purple)}
+.box{fill:var(--panel);stroke:var(--border)}
+
+.inner{fill:var(--inner);stroke:var(--border)}
+.tiny{font-size:14px}.small{font-size:17px}.body{font-size:20px}.h1{font-size:44px;font-weight:700;letter-spacing:-1px}
+.cursor{animation:blink 1.05s steps(1,end) infinite}@keyframes blink{50%{opacity:0}}
+</style>
+<rect fill="var(--bg)" width="1200" height="360" rx="18"/>
+<rect class="inner" x="28" y="28" width="1144" height="304" rx="14"/>
+<circle cx="55" cy="54" r="6" fill="#ff5f56"/><circle cx="75" cy="54" r="6" fill="#ffbd2e"/><circle cx="95" cy="54" r="6" fill="#27c93f"/>
+<text class="muted tiny" x="114" y="59">~/sudeep-c — agents.robotics.log</text>
+<text class="green small" x="58" y="108">$ whoami</text>
+<text class="fg h1" x="58" y="160">SUDEEP CHAKRABORTY</text>
+<text class="blue body" x="58" y="200">agentic ai · google adk · robotics · applied ml</text>
+<text class="muted small" x="58" y="244">I build agentic AI systems with Google ADK and explore where reasoning models meet robotics.</text>
+<text class="fg small" x="58" y="276">guarded tools. reproducible proofs. real-world actuation.</text>
+<text class="purple small" x="58" y="308">intent → contract → agent → evidence</text>
+<rect class="green cursor" x="442" y="292" width="10" height="18" rx="1"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<style>
+:root{color-scheme:light dark;--bg:#0d1117;--panel:#161b22;--inner:#010409;--fg:#f0f6fc;--muted:#8b949e;--border:#30363d;--green:#3fb950;--blue:#58a6ff;--purple:#bc8cff}
+@media(prefers-color-scheme:light){:root{--bg:#ffffff;--panel:#f6f8fa;--inner:#f6f8fa;--fg:#1f2328;--muted:#57606a;--border:#d0d7de;--green:#1a7f37;--blue:#0969da;--purple:#8250df}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
+.fg{fill:var(--fg)}.muted{fill:var(--muted)}.green{fill:var(--green)}.blue{fill:var(--blue)}.purple{fill:var(--purple)}
+.box{fill:var(--panel);stroke:var(--border)}
+</style>
+<rect width="1200" height="630" fill="var(--bg)"/>
+<rect class="box" x="42" y="42" width="1116" height="546" rx="22"/>
+<text class="green" x="82" y="108" font-size="18">~/SUDEEP-C — AGENTS.ROBOTICS.LOG</text>
+<text class="fg" x="82" y="190" font-size="54" font-weight="800">Sudeep Chakraborty</text>
+<text class="blue" x="82" y="250" font-size="25">agentic ai · google adk · robotics · applied ml</text>
+<line x1="82" y1="300" x2="1118" y2="300" stroke="var(--border)"/>
+<text class="fg" x="82" y="362" font-size="21">GOOGLE ADK · MULTI-AGENT AI · ROBOTICS · APPLIED ML · CURATED GUIDES</text>
+<text class="muted" x="82" y="422" font-size="19">I build agentic AI systems with Google ADK and explore where reasoning models meet robotics.</text>
+<text class="green" x="82" y="526" font-size="20">github.com/sudeep-c</text>
+<text class="muted" x="1118" y="526" text-anchor="end" font-size="16">intent → contract → agent → evidence</text>
+</svg>
